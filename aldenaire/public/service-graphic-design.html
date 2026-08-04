@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graphic Design Services | Aldenaire Solutions - Creative Visual Solutions</title>
+  <meta name="description" content="Professional graphic design services for web, print, and digital media. Creative visual solutions that elevate your brand and engage your audience.">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* Custom animations for graphic design page */
+    .graphic-design-hero {
+      background: linear-gradient(135deg, #ff6b6b 0%, #feca57 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .graphic-design-hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="2" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23dots)"/></svg>');
+      animation: float 15s ease-in-out infinite;
+    }
+    
+    .graphic-card {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 25px;
+      padding: 2.5rem;
+      margin: 1rem;
+      transition: all 0.4s ease;
+      animation: slideInUp 0.8s ease-out;
+    }
+    
+    .graphic-card:hover {
+      transform: translateY(-15px) rotate(2deg);
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+    }
+    
+    .design-categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2.5rem;
+      margin: 4rem 0;
+    }
+    
+    .design-category {
+      background: white;
+      border-radius: 25px;
+      padding: 3rem 2rem;
+      text-align: center;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+      border: 2px solid transparent;
+    }
+    
+    .design-category::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(135deg, rgba(255, 107, 107, 0.1), rgba(254, 202, 87, 0.1));
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+    
+    .design-category:hover::before {
+      opacity: 1;
+    }
+    
+    .design-category:hover {
+      transform: scale(1.05) translateY(-10px);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+      border-color: #ff6b6b;
+    }
+    
+    .category-icon {
+      font-size: 4rem;
+      margin-bottom: 1.5rem;
+      background: linear-gradient(135deg, #ff6b6b, #feca57);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      transition: transform 0.3s ease;
+    }
+    
+    .design-category:hover .category-icon {
+      transform: scale(1.2) rotate(5deg);
+    }
+    
+    .design-process {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 3rem;
+      margin: 4rem 0;
+    }
+    
+    .process-item {
+      background: linear-gradient(145deg, #ffffff, #f8f9fa);
+      border-radius: 20px;
+      padding: 3rem 2rem;
+      text-align: center;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .process-item::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 107, 107, 0.2), transparent);
+      transition: left 0.6s ease;
+    }
+    
+    .process-item:hover::after {
+      left: 100%;
+    }
+    
+    .process-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+    }
+    
+    .process-number {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(135deg, #ff6b6b, #feca57);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      margin: 0 auto 1.5rem;
+      font-size: 1.5rem;
+      box-shadow: 0 10px 20px rgba(255, 107, 107, 0.3);
+    }
+    
+    .animated-text {
+      background: linear-gradient(135deg, #ff6b6b, #feca57, #ff9ff3);
+      background-size: 200% 200%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: gradientShift 4s ease-in-out infinite;
+    }
+    
+    @keyframes gradientShift {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-25px) rotate(2deg); }
+    }
+    
+    @keyframes slideInUp {
+      from {
+        opacity: 0;
+        transform: translateY(60px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .color-palette {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+    
+    .color-dot {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      animation: pulse 2s ease-in-out infinite;
+    }
+    
+    .color-dot:nth-child(1) { background: #ff6b6b; animation-delay: 0s; }
+    .color-dot:nth-child(2) { background: #feca57; animation-delay: 0.5s; }
+    .color-dot:nth-child(3) { background: #48dbfb; animation-delay: 1s; }
+    .color-dot:nth-child(4) { background: #ff9ff3; animation-delay: 1.5s; }
+    
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <div class="logo">
+        <img src="images/Logo.png" alt="Aldenaire Solutions" class="logo-img">
+        Aldenaire <span class="accent">Solutions</span>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+          <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+          <li><a href="services.html"><i class="fas fa-cogs"></i> Services</a></li>
+          <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="dark-toggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero service-hero graphic-design-hero">
+    <div class="hero-particles"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="gradient-text animated-text">Graphic Design</h1>
+          <p class="hero-subtitle">Creative graphic design solutions for web, print, and digital media that elevate your brand and engage your audience with stunning visuals.</p>
+          <div class="color-palette">
+            <div class="color-dot"></div>
+            <div class="color-dot"></div>
+            <div class="color-dot"></div>
+            <div class="color-dot"></div>
+          </div>
+          <div class="hero-actions">
+            <a href="#service-details" class="primary-cta">
+              <i class="fas fa-paint-brush"></i>
+              Explore Services
+            </a>
+            <a href="contact.html" class="secondary-cta">
+              <i class="fas fa-paper-plane"></i>
+              Get Quote
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="floating-card graphic-card">
+            <i class="fas fa-paint-brush"></i>
+            <span>Creative Design</span>
+          </div>
+          <div class="floating-card graphic-card">
+            <i class="fas fa-palette"></i>
+            <span>Color Theory</span>
+          </div>
+          <div class="floating-card graphic-card">
+            <i class="fas fa-eye"></i>
+            <span>Visual Impact</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="service-details" class="service-detail-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Our Graphic Design Services</h2>
+        <p class="section-subtitle">Comprehensive design solutions that bring your ideas to life with creativity and precision</p>
+      </div>
+
+      <div class="design-categories">
+        <div class="design-category">
+          <div class="category-icon">
+            <i class="fas fa-print"></i>
+          </div>
+          <h3>Print Design</h3>
+          <p>Business cards, brochures, flyers, posters, and all print materials designed to make a lasting impression.</p>
+        </div>
+        
+        <div class="design-category">
+          <div class="category-icon">
+            <i class="fas fa-desktop"></i>
+          </div>
+          <h3>Digital Design</h3>
+          <p>Social media graphics, website banners, email templates, and digital marketing materials.</p>
+        </div>
+        
+        <div class="design-category">
+          <div class="category-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>Mobile Graphics</h3>
+          <p>App icons, mobile interfaces, and graphics optimized for mobile devices and platforms.</p>
+        </div>
+        
+        <div class="design-category">
+          <div class="category-icon">
+            <i class="fas fa-bullhorn"></i>
+          </div>
+          <h3>Marketing Materials</h3>
+          <p>Campaign graphics, advertisements, and promotional materials that drive engagement.</p>
+        </div>
+        
+        <div class="design-category">
+          <div class="category-icon">
+            <i class="fas fa-palette"></i>
+          </div>
+          <h3>Brand Identity</h3>
+          <p>Complete visual identity packages including logos, color schemes, and brand guidelines.</p>
+        </div>
+        
+        <div class="design-category">
+          <div class="category-icon">
+            <i class="fas fa-paint-brush"></i>
+          </div>
+          <h3>Custom Illustrations</h3>
+          <p>Unique illustrations and custom artwork that perfectly represent your brand and message.</p>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <h2 class="section-title">Our Design Process</h2>
+        <p class="section-subtitle">A proven methodology that ensures exceptional results every time</p>
+      </div>
+
+      <div class="design-process">
+        <div class="process-item">
+          <div class="process-number">1</div>
+          <h3>Discovery & Brief</h3>
+          <p>We start by understanding your goals, target audience, and brand requirements to create a comprehensive design brief.</p>
+        </div>
+        
+        <div class="process-item">
+          <div class="process-number">2</div>
+          <h3>Research & Inspiration</h3>
+          <p>Our team researches your industry, competitors, and current design trends to inform the creative direction.</p>
+        </div>
+        
+        <div class="process-item">
+          <div class="process-number">3</div>
+          <h3>Concept Development</h3>
+          <p>We create multiple design concepts and variations, exploring different styles and approaches.</p>
+        </div>
+        
+        <div class="process-item">
+          <div class="process-number">4</div>
+          <h3>Design & Refinement</h3>
+          <p>Selected concepts are refined with attention to typography, color theory, and visual hierarchy.</p>
+        </div>
+        
+        <div class="process-item">
+          <div class="process-number">5</div>
+          <h3>Client Feedback</h3>
+          <p>We collaborate with you to gather feedback and make necessary adjustments to perfect the design.</p>
+        </div>
+        
+        <div class="process-item">
+          <div class="process-number">6</div>
+          <h3>Final Delivery</h3>
+          <p>You receive your final designs in all required formats, ready for immediate use across all platforms.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Ready to Transform Your Visual Identity?</h2>
+        <p>Let's create stunning graphics that elevate your brand and engage your audience</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="primary-cta">
+            <i class="fas fa-paper-plane"></i>
+            Start Your Project
+          </a>
+          <a href="tel:+919380425058" class="secondary-cta">
+            <i class="fas fa-phone"></i>
+            Call Us Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <img src="images/Logo.png" alt="Aldenaire Solutions" class="logo-img">
+            <span>Aldenaire <span class="accent">Solutions</span></span>
+          </div>
+          <p>Delivering top-notch digital solutions to businesses of all sizes. We help you achieve digital transformation and sustainable growth.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="service-web-development.html">Web Development</a></li>
+            <li><a href="service-mobile-app.html">Mobile Apps</a></li>
+            <li><a href="service-digital-marketing.html">Digital Marketing</a></li>
+            <li><a href="service-cloud-solutions.html">Cloud Solutions</a></li>
+            <li><a href="service-cybersecurity.html">Cybersecurity</a></li>
+            <li><a href="service-ui-ux-design.html">UI/UX Design</a></li>
+            <li><a href="service-devops.html">DevOps</a></li>
+            <li><a href="service-data-analytics.html">Data Analytics</a></li>
+            <li><a href="service-ai-automation.html">AI Automation</a></li>
+            <li><a href="service-advertisement-branding.html">Advertisement & Branding</a></li>
+            <li><a href="service-logo-design.html">Logo Design</a></li>
+            <li><a href="service-graphic-design.html">Graphic Design</a></li>
+            <li><a href="service-business-services.html">Business Services</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <p><i class="fas fa-map-marker-alt"></i> Site Number 434, 2nd main, 10th cross road, Bangalore Urban, Karnataka 560072, India</p>
+          <p><i class="fas fa-phone"></i> +919380425058</p>
+          <p><i class="fas fa-envelope"></i> aldenairesolutions@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 ITProServices. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html> 

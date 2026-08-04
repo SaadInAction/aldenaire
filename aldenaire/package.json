@@ -1,0 +1,12 @@
+{
+  "name": "it-services-website",
+  "version": "1.0.0",
+  "description": "Professional IT services company website with Node.js backend.",
+  "main": "server/app.js",
+  "scripts": {
+    "start": "node server/app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

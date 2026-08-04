@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Aldenaire Solutions - Get In Touch</title>
+  <meta name="description" content="Contact Aldenaire Solutions for your digital solutions. Get in touch with our expert team for web development, mobile apps, and more. We're here to help your business grow.">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-flex">
+      <div class="logo">
+        <img src="images/Logo.png" alt="Aldenaire Solutions" class="logo-img">
+        <span>Aldenaire <span class="accent">Solutions</span></span>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+          <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+          <li><a href="services.html"><i class="fas fa-cogs"></i> Services</a></li>
+          <li><a href="testimonials.html"><i class="fas fa-star"></i> Testimonials</a></li>
+          <li><a href="projects.html"><i class="fas fa-rocket"></i> Our Projects</a></li>
+          <li><a href="contact.html" class="active"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="dark-toggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero contact-hero">
+    <div class="hero-bg">
+      <div class="hero-particles"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1 class="hero-title">
+          Get In <span class="gradient-text">Touch</span>
+        </h1>
+        <p class="hero-subtitle">Let's discuss your requirements in detail. We're here to help your business grow and succeed with our expert digital solutions.</p>
+        <div class="hero-actions">
+          <a href="#contact-form" class="cta primary-cta">
+            <i class="fas fa-paper-plane"></i>
+            Send Message
+          </a>
+          <a href="tel:+916362299281" class="cta secondary-cta">
+            <i class="fas fa-phone"></i>
+            Call Now
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="floating-card">
+          <i class="fas fa-envelope"></i>
+          <span>Email Us</span>
+        </div>
+        <div class="floating-card">
+          <i class="fas fa-phone"></i>
+          <span>Call Us</span>
+        </div>
+        <div class="floating-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>Visit Us</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact-form">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Contact Form -->
+        <div class="contact-form-container">
+          <div class="section-header">
+            <h2 class="section-title">Send Us a Message</h2>
+            <p class="section-subtitle">Tell us about your project and we'll get back to you within 24 hours</p>
+          </div>
+          <form id="contact-form" class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name"><i class="fas fa-user"></i> Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+              </div>
+              <div class="form-group">
+                <label for="email"><i class="fas fa-envelope"></i> Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+              </div>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone"><i class="fas fa-phone"></i> Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+              </div>
+              <div class="form-group">
+                <label for="service"><i class="fas fa-cogs"></i> Service Interest</label>
+                <select id="service" name="service">
+                  <option value="">Select a service</option>
+                  <option value="Web Development">Web Development</option>
+                  <option value="Mobile App Development">Mobile App Development</option>
+                  <option value="Digital Marketing">Digital Marketing</option>
+                  <option value="Business Services & Trademark">Business Services & Trademark</option>
+                  <option value="UI/UX Design">UI/UX Design</option>
+                  <option value="Cloud Solutions">Cloud Solutions</option>
+                  <option value="Cybersecurity">Cybersecurity</option>
+                  <option value="DevOps">DevOps</option>
+                  <option value="Data Analytics">Data Analytics</option>
+                  <option value="AI Automation & Chatbots">AI Automation & Chatbots</option>
+                  <option value="Advertisement & Branding">Advertisement & Branding</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="subject"><i class="fas fa-tag"></i> Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Enter subject" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="message"><i class="fas fa-comment-alt"></i> Message</label>
+              <textarea id="message" name="message" placeholder="Tell us about your project or inquiry" rows="6" required></textarea>
+            </div>
+            
+            <button type="submit" class="submit-btn">
+              <i class="fas fa-paper-plane"></i>
+              Send Message
+            </button>
+          </form>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="contact-info-container">
+          <div class="section-header">
+            <h2 class="section-title">Contact Information</h2>
+            <p class="section-subtitle">Get in touch with us through any of these channels</p>
+          </div>
+          <div class="contact-info-grid">
+            <div class="contact-info-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Our Location</h3>
+                <p>Site Number 434, 2nd main, 10th cross road, Bangalore Urban, Karnataka 560072, India</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Phone Number</h3>
+                <p>+919380425058</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Email Address</h3>
+                <p>aldenairesolutions@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Business Hours</h3>
+                <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                <p>Saturday: 9:00 AM - 2:00 PM</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Social Links -->
+          <div class="social-section">
+            <h3>Follow Us</h3>
+            <div class="social-links">
+              <a href="https://www.facebook.com/profile.php?id=61578776612687" aria-label="Facebook" class="social-link" target="_blank">
+                <i class="fab fa-facebook"></i>
+              </a>
+              <a href="https://x.com/Aldenaireglobal" aria-label="X (Twitter)" class="social-link" target="_blank">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="https://www.linkedin.com/company/aldenairesolutions" aria-label="LinkedIn" class="social-link" target="_blank">
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a href="https://www.instagram.com/aldenaireglobal/" aria-label="Instagram" class="social-link" target="_blank">
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Find Us</h2>
+        <p class="section-subtitle">Visit our office in Bangalore, India</p>
+      </div>
+      <div class="map-container">
+        <div class="map-placeholder">
+          <i class="fas fa-map-marked-alt"></i>
+          <h3>Our Office Location</h3>
+          <p>Site Number 434, 2nd main, 10th cross road, Bangalore Urban, Karnataka 560072, India</p>
+          <a href="https://maps.google.com" target="_blank" class="map-link">
+            <i class="fas fa-external-link-alt"></i>
+            View on Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Common questions about our services and process</p>
+      </div>
+      <div class="faq-grid" id="faq-list">
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>How quickly can you start my project?</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>We typically start projects within 1-2 weeks after the initial consultation and project planning phase.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>What is your typical project timeline?</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Project timelines vary based on complexity. Simple websites take 2-4 weeks, while complex applications can take 2-6 months.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Do you provide ongoing support after project completion?</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Yes, we offer various support and maintenance packages to ensure your solution continues to perform optimally.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Can you work with my existing team or systems?</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Absolutely! We can integrate with your existing team and systems, or work independently based on your preferences.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <img src="images/Logo.png" alt="Aldenaire Solutions" class="logo-img">
+            <span>Aldenaire <span class="accent">Solutions</span></span>
+          </div>
+          <p>Delivering top-notch digital solutions to businesses of all sizes. We help you achieve digital transformation and sustainable growth.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/profile.php?id=61578776612687" aria-label="Facebook" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://x.com/Aldenaireglobal" aria-label="X (Twitter)" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/company/aldenairesolutions" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/aldenaireglobal/" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+          </div>
+      </div>
+        <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="projects.html">Our Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+        <div class="footer-section">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="service-web-development.html">Web Development</a></li>
+            <li><a href="service-mobile-app.html">Mobile Apps</a></li>
+            <li><a href="service-digital-marketing.html">Digital Marketing</a></li>
+            <li><a href="service-cloud-solutions.html">Cloud Solutions</a></li>
+            <li><a href="service-cybersecurity.html">Cybersecurity</a></li>
+            <li><a href="service-ui-ux-design.html">UI/UX Design</a></li>
+            <li><a href="service-devops.html">DevOps</a></li>
+            <li><a href="service-data-analytics.html">Data Analytics</a></li>
+            <li><a href="service-ai-automation.html">AI Automation</a></li>
+            <li><a href="service-advertisement-branding.html">Advertisement & Branding</a></li>
+            <li><a href="service-logo-design.html">Logo Design</a></li>
+            <li><a href="service-graphic-design.html">Graphic Design</a></li>
+            <li><a href="service-business-services.html">Business Services</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <p><i class="fas fa-map-marker-alt"></i> Site Number 434, 2nd main, 10th cross road, Bangalore Urban, Karnataka 560072, India</p>
+          <p><i class="fas fa-phone"></i> +919380425058</p>
+          <p><i class="fas fa-envelope"></i> aldenairesolutions@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Aldenaire Solutions. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Live Chat Widget -->
+  <div id="livechat-bubble">
+    <i class="fas fa-comments"></i>
+  </div>
+  <div id="livechat-window">
+    <div class="livechat-header">
+      <span><i class="fas fa-headset"></i> Live Chat</span>
+      <button id="livechat-close"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="livechat-messages" id="livechat-messages">
+      <div class="livechat-msg ai">Hello! How can we help you today?</div>
+    </div>
+    <form class="livechat-form" id="livechat-form">
+      <input type="text" id="livechat-input" placeholder="Type your message..." />
+      <button type="submit"><i class="fas fa-paper-plane"></i></button>
+    </form>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/livechat.js"></script>
+</body>
+</html> 

@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logo Design Services | Aldenaire Solutions - Creative Brand Identity</title>
+  <meta name="description" content="Professional logo design services creating unique, memorable logos that capture your brand's identity and vision. Custom logo design for businesses.">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* Custom animations for logo design page */
+    .logo-design-hero {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .logo-design-hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+      animation: float 20s ease-in-out infinite;
+    }
+    
+    .logo-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 20px;
+      padding: 2rem;
+      margin: 1rem;
+      transition: all 0.3s ease;
+      animation: slideInUp 0.8s ease-out;
+    }
+    
+    .logo-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    }
+    
+    .logo-process {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin: 3rem 0;
+    }
+    
+    .process-step {
+      text-align: center;
+      padding: 2rem;
+      background: linear-gradient(145deg, #ffffff, #f0f0f0);
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .process-step::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+      transition: left 0.5s ease;
+    }
+    
+    .process-step:hover::before {
+      left: 100%;
+    }
+    
+    .process-step:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+    
+    .process-number {
+      width: 50px;
+      height: 50px;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      margin: 0 auto 1rem;
+      font-size: 1.2rem;
+    }
+    
+    .logo-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      margin: 3rem 0;
+    }
+    
+    .logo-item {
+      background: white;
+      border-radius: 15px;
+      padding: 2rem;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .logo-item::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    
+    .logo-item:hover::after {
+      opacity: 1;
+    }
+    
+    .logo-item:hover {
+      transform: scale(1.05);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    }
+    
+    .logo-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+    
+    @keyframes slideInUp {
+      from {
+        opacity: 0;
+        transform: translateY(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .animated-text {
+      background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+      background-size: 200% 200%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: gradientShift 3s ease-in-out infinite;
+    }
+    
+    @keyframes gradientShift {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <div class="logo">
+        <img src="images/Logo.png" alt="Aldenaire Solutions" class="logo-img">
+        Aldenaire <span class="accent">Solutions</span>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+          <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+          <li><a href="services.html"><i class="fas fa-cogs"></i> Services</a></li>
+          <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="dark-toggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero service-hero logo-design-hero">
+    <div class="hero-particles"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="gradient-text animated-text">Logo Design</h1>
+          <p class="hero-subtitle">Create a lasting impression with unique, memorable logos that capture your brand's identity and vision. We transform your ideas into powerful visual symbols.</p>
+          <div class="hero-actions">
+            <a href="#service-details" class="primary-cta">
+              <i class="fas fa-pen-fancy"></i>
+              Explore Services
+            </a>
+            <a href="contact.html" class="secondary-cta">
+              <i class="fas fa-paper-plane"></i>
+              Get Quote
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="floating-card logo-card">
+            <i class="fas fa-pen-fancy"></i>
+            <span>Creative Design</span>
+          </div>
+          <div class="floating-card logo-card">
+            <i class="fas fa-palette"></i>
+            <span>Unique Identity</span>
+          </div>
+          <div class="floating-card logo-card">
+            <i class="fas fa-eye"></i>
+            <span>Memorable</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="service-details" class="service-detail-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Our Logo Design Process</h2>
+        <p class="section-subtitle">We follow a proven process to create logos that perfectly represent your brand</p>
+      </div>
+
+      <div class="logo-process">
+        <div class="process-step">
+          <div class="process-number">1</div>
+          <h3>Discovery & Research</h3>
+          <p>We start by understanding your brand, target audience, and industry to create a logo that resonates with your market.</p>
+        </div>
+        
+        <div class="process-step">
+          <div class="process-number">2</div>
+          <h3>Concept Development</h3>
+          <p>Our designers create multiple concepts and variations, exploring different styles and approaches to find the perfect direction.</p>
+        </div>
+        
+        <div class="process-step">
+          <div class="process-number">3</div>
+          <h3>Design & Refinement</h3>
+          <p>We refine the chosen concept, perfecting colors, typography, and proportions to create a polished, professional logo.</p>
+        </div>
+        
+        <div class="process-step">
+          <div class="process-number">4</div>
+          <h3>Delivery & Support</h3>
+          <p>You receive your logo in all necessary formats, along with brand guidelines and ongoing support for your design needs.</p>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <h2 class="section-title">Logo Design Services</h2>
+        <p class="section-subtitle">Comprehensive logo design solutions for businesses of all sizes</p>
+      </div>
+
+      <div class="logo-gallery">
+        <div class="logo-item">
+          <div class="logo-icon">
+            <i class="fas fa-building"></i>
+          </div>
+          <h3>Corporate Logos</h3>
+          <p>Professional logos for established businesses and corporations that convey trust and reliability.</p>
+        </div>
+        
+        <div class="logo-item">
+          <div class="logo-icon">
+            <i class="fas fa-rocket"></i>
+          </div>
+          <h3>Startup Logos</h3>
+          <p>Fresh, innovative logos for startups and new businesses that stand out in competitive markets.</p>
+        </div>
+        
+        <div class="logo-item">
+          <div class="logo-icon">
+            <i class="fas fa-store"></i>
+          </div>
+          <h3>Brand Identity</h3>
+          <p>Complete brand identity packages including logos, color palettes, and brand guidelines.</p>
+        </div>
+        
+        <div class="logo-item">
+          <div class="logo-icon">
+            <i class="fas fa-paint-brush"></i>
+          </div>
+          <h3>Logo Redesign</h3>
+          <p>Modernize existing logos while maintaining brand recognition and customer loyalty.</p>
+        </div>
+        
+        <div class="logo-item">
+          <div class="logo-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>Digital Logos</h3>
+          <p>Logos optimized for digital platforms, social media, and mobile applications.</p>
+        </div>
+        
+        <div class="logo-item">
+          <div class="logo-icon">
+            <i class="fas fa-print"></i>
+          </div>
+          <h3>Print-Ready Logos</h3>
+          <p>High-resolution logos perfect for business cards, signage, and printed materials.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Ready to Create Your Perfect Logo?</h2>
+        <p>Let's discuss your brand vision and create a logo that perfectly represents your business</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="primary-cta">
+            <i class="fas fa-paper-plane"></i>
+            Start Your Project
+          </a>
+          <a href="tel:+919380425058" class="secondary-cta">
+            <i class="fas fa-phone"></i>
+            Call Us Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <img src="images/Logo.png" alt="Aldenaire Solutions" class="logo-img">
+            <span>Aldenaire <span class="accent">Solutions</span></span>
+          </div>
+          <p>Delivering top-notch digital solutions to businesses of all sizes. We help you achieve digital transformation and sustainable growth.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="service-web-development.html">Web Development</a></li>
+            <li><a href="service-mobile-app.html">Mobile Apps</a></li>
+            <li><a href="service-digital-marketing.html">Digital Marketing</a></li>
+            <li><a href="service-cloud-solutions.html">Cloud Solutions</a></li>
+            <li><a href="service-cybersecurity.html">Cybersecurity</a></li>
+            <li><a href="service-ui-ux-design.html">UI/UX Design</a></li>
+            <li><a href="service-devops.html">DevOps</a></li>
+            <li><a href="service-data-analytics.html">Data Analytics</a></li>
+            <li><a href="service-ai-automation.html">AI Automation</a></li>
+            <li><a href="service-advertisement-branding.html">Advertisement & Branding</a></li>
+            <li><a href="service-logo-design.html">Logo Design</a></li>
+            <li><a href="service-graphic-design.html">Graphic Design</a></li>
+            <li><a href="service-business-services.html">Business Services</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <p><i class="fas fa-map-marker-alt"></i> Site Number 434, 2nd main, 10th cross road, Bangalore Urban, Karnataka 560072, India</p>
+          <p><i class="fas fa-phone"></i> +919380425058</p>
+          <p><i class="fas fa-envelope"></i> aldenairesolutions@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 ITProServices. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html> 
